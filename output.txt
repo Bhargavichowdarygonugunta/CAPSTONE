@@ -1,0 +1,15 @@
+POS Tags:
+The	DET	DT
+quick	ADJ	JJ
+brown	ADJ	JJ
+fox	NOUN	NN
+jumps	VERB	VBZ
+over	ADP	IN
+the	DET	DT
+lazy	ADJ	JJ
+dog	NOUN	NN
+.	PUNCT	.
+
+Noun Phrases (Chunks):
+The quick brown fox
+the lazy dog
